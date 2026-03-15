@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<title>Practice Grid Layout</title>
+
+<style>
+
+body{
+background:#f5f5f5;
+}
+
+h2{
+text-align:center;
+margin:20px;
+}
+
+.grid-container{
+display:grid;
+grid-template-columns: repeat(6,1fr);
+grid-template-rows: repeat(5,100px);
+gap:5px;
+}
+
+.box{
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+font-size:20px;
+color:black;
+}
+
+/* Boxes */
+
+.box1{grid-column:1/3; grid-row:1/3; background:#ffd700;}
+.box2{grid-column:3/5; grid-row:1; background:orange;}
+.box3{grid-column:3/5; grid-row:2; background:yellow;}
+.box4{grid-column:3; grid-row:3; background:green;}
+.box5{grid-column:4; grid-row:3; background:violet;}
+.box6{grid-column:5; grid-row:3; background:yellow;}
+.box7{grid-column:5/7; grid-row:1; background:#ff7f7f;}
+.box8{grid-column:5/7; grid-row:2/4; background:#556b2f;}
+
+.box9{grid-column:1/3; grid-row:3; background:gold;}
+.box10{grid-column:3/5; grid-row:4; background:orange;}
+.box11{grid-column:1; grid-row:5; background:lightblue;}
+.box12{grid-column:2; grid-row:5; background:skyblue;}
+.box13{grid-column:3; grid-row:5; background:orange;}
+
+.box14{grid-column:4/6; grid-row:4/6; background:#ff6b6b;}
+.box15{grid-column:6; grid-row:4; background:violet;}
+.box16{grid-column:6; grid-row:5; background:yellow;}
+.box17{grid-column:6; grid-row:6; background:#ddd;}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Practice Grid Layout</h2>
+
+<div class="grid-container">
+
+<div class="box box1">1</div>
+<div class="box box2">2</div>
+<div class="box box3">3</div>
+<div class="box box4">4</div>
+<div class="box box5">5</div>
+<div class="box box6">6</div>
+<div class="box box7">7</div>
+<div class="box box8">8</div>
+<div class="box box9">9</div>
+<div class="box box10">10</div>
+<div class="box box11">11</div>
+<div class="box box12">12</div>
+<div class="box box13">13</div>
+<div class="box box14">14</div>
+<div class="box box15">15</div>
+<div class="box box16">16</div>
+<div class="box box17">17</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
