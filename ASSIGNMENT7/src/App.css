@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.main {
+  width: 80%;
+  margin: auto;
+  text-align: center;
+}
+
+/* Counter */
+.count {
+  font-size: 40px;
+  margin-top: 20px;
+}
+
+.btns button {
+  margin: 5px;
+  padding: 6px 15px;
+  background-color: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.num {
+  margin: 10px;
+}
+
+/* Input */
+.inputBar {
+  background: #444;
+  padding: 10px;
+}
+
+.inputBar input {
+  padding: 5px;
+  width: 200px;
+}
+
+.inputBar button {
+  margin-left: 10px;
+  padding: 5px 10px;
+}
+
+/* Heading */
+.heading {
+  margin: 20px 0;
+}
+
+/* List */
+.list {
+  list-style: disc;
+  text-align: left;
+}
+
+.item {
+  border: 1px solid black;
+  margin: 10px;
+  padding: 5px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.buyBtn {
+  background: green;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+}
